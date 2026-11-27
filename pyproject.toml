@@ -1,0 +1,13 @@
+[project]
+name = "lobmm"
+version = "0.1.0"
+description = "A limit order book matching engine and a market maker agent."
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "flask==3.0.3",
+    "numpy==2.0.0",
+    "requests==2.32.3",
+    "scipy==1.14.0",
+    "sortedcontainers==2.4.0",
+]
